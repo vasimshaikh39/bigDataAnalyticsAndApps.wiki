@@ -6,6 +6,8 @@ In ICP-1 learned
 3. Import python libraries in google colab 
 4. Basic data analysis - read file , row/ column count, find duplicates from give data, find missing data record count etc. 
 5. Created a wiki doc and uploaded (containing repository details and code screenshots)
+6. Video recording link - https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d0e3a081-ec8f-4fdb-95d9-ac26001fd81e
+
 
 
 
