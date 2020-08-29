@@ -1,3 +1,11 @@
 Bid Data Analytics and Apps - ICP-1 
 
+In ICP-1 learned  
+1. How to install github and create repository 
+2. How to start with google colab for analysis and visualization
+3. Import python libraries in google colab 
+4. Basic data analysis - read file , row/ column count, find duplicates from give data, find missing data record count etc. 
+5. Created a wiki doc and uploaded (containing repository details and code screenshots)
+
+
 
